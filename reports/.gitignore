@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+tokens/
+.env
+*.pkl
+credentials.json
+token.pickle
+src/tokens/
+*.pickle
+.env

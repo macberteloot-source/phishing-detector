@@ -1,0 +1,50 @@
+FROM: martine.ducornet@epitech.eu
+SUBJECT: Career Meeting Epitech 21 mai
+
+Bonjour,
+Vous trouverez ci-après la liste des entreprises inscrites au Career Meeting jeudi prochain. 
+Pouvez-vous svp me confirmer votre venue sur le campus ?
+
+CAMPUS PRO
+journée
+Stage
+ADFINITAS
+matin
+Stage
+CONEX
+après-midi
+Stage et Alternance
+DECATHLON
+matin
+Alternance
+EXTIA
+matin
+Stage et Alternance
+FIT RETAIL
+après-midi
+Stage
+HEDERA IT
+matin
+Stage et Alternance
+IBS
+après-midi
+Stage et Alternance
+INFOTEL
+matin
+Stage et Alternance
+MARINE NATIONALE
+matin  
+Stage et Alternance  
+OPEN
+matin
+Alternance
+OVH Cloud
+journée
+Stage et Alternance
+SPARK INNOVATION
+matin
+Stage
+ Je vous transmettrai les offres qui nous seront transmises d'ici le forum. Il est fort probable que, malgré nos relances, nous ne recevions pas toutes les offres des entreprises mais venez les rencontrer le jour J
+Bonne journée,
+
+Cordialement,

@@ -1,0 +1,11 @@
+FROM: newsletter@github.com
+SUBJECT: GitHub Weekly Update
+
+Hello,
+
+Here is your weekly GitHub summary.
+
+Visit:
+https://github.com
+
+Regards.
